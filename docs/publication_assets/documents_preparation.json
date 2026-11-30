@@ -1,0 +1,32 @@
+[
+  {
+    "source": "CAHIER_DES_CHARGES_WEBCOGNITIVE.md",
+    "type": "Markdown",
+    "paths_neutralized": 0
+  },
+  {
+    "source": "EXPLICATION_PROJET_WEBCOGNITIVE.md",
+    "type": "Markdown",
+    "paths_neutralized": 1
+  },
+  {
+    "source": "CAHIER_DES_CHARGES_WEBCOGNITIVE.pdf",
+    "type": "PDF",
+    "text_objects_neutralized": 0
+  },
+  {
+    "source": "FICHIER_EXPLICATIF_WEBCOGNITIVE.pdf",
+    "type": "PDF",
+    "text_objects_neutralized": 0
+  },
+  {
+    "source": "presentation-WebCognitive.pdf",
+    "type": "PDF",
+    "text_objects_neutralized": 0
+  },
+  {
+    "source": "rapport-WebCognitive.pdf",
+    "type": "PDF",
+    "text_objects_neutralized": 15
+  }
+]

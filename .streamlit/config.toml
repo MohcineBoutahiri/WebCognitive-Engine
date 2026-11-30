@@ -1,0 +1,30 @@
+[server]
+address = "127.0.0.1"
+port = 8501
+headless = true
+enableCORS = true
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+showErrorDetails = "none"
+
+[theme]
+base = "light"
+primaryColor = "#1762C4"
+backgroundColor = "#F7F9FC"
+secondaryBackgroundColor = "#EDF2F8"
+textColor = "#172B46"
+font = "sans-serif"
+baseRadius = "0.7rem"
+borderColor = "#D9E2EE"
+
+[theme.sidebar]
+backgroundColor = "#101E34"
+secondaryBackgroundColor = "#1D304C"
+textColor = "#F0F5FC"
+primaryColor = "#75B9FF"
+borderColor = "#3A506D"
+linkColor = "#A7D3FF"

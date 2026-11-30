@@ -1,0 +1,337 @@
+﻿category,path,bytes,reason
+A,.env.example,426,"Code, test, configuration ou documentation sélectionnée"
+A,.gitignore,459,"Code, test, configuration ou documentation sélectionnée"
+A,.streamlit/config.toml,554,"Code, test, configuration ou documentation sélectionnée"
+C,data/chroma_db/243ee41f-af8d-47a7-982b-3d2c26f12909/data_level0.bin,4639168,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/chroma_db/243ee41f-af8d-47a7-982b-3d2c26f12909/header.bin,100,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/chroma_db/243ee41f-af8d-47a7-982b-3d2c26f12909/index_metadata.pickle,409800,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/chroma_db/243ee41f-af8d-47a7-982b-3d2c26f12909/length.bin,11072,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/chroma_db/243ee41f-af8d-47a7-982b-3d2c26f12909/link_lists.bin,24196,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/chroma_db/chroma.sqlite3,20566016,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/processed/docx/01_ANSSI_REMPAR22_Mise_en_situation_Animation.docx.json,15157,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/processed/docx/02_ANSSI_REMPAR22_Mise_en_situation_Joueurs.docx.json,18516,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/processed/docx/03_ANSSI_Simulation_Stimuli_Mails.docx.json,4014,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/processed/docx/04_ANSSI_Simulation_Cahier_des_charges.docx.json,4195,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/processed/html/01_cybermalveillance_ransomware_organisations.html.json,46786,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/processed/html/02_cybermalveillance_definition_ransomware.html.json,24734,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/processed/html/03_cybermalveillance_sauvegardes.html.json,23334,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/processed/html/04_cybermalveillance_phishing.html.json,29724,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/processed/html/05_cybermalveillance_10_mesures.html.json,19342,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/processed/html/12_certfr_menace_ransomware.html.json,5971,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/processed/html/13_certfr_lockbit.html.json,5156,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/processed/html/14_certfr_fin12.html.json,4956,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/processed/html/15_anssi_10_regles_securite.html.json,16877,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/processed/html/16_certfr_wannacry.html.json,15262,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/processed/html/17_anssi_anticiper_gerer_crise_cyber.html.json,13658,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/processed/pdf/20220427_NP_TLPWHITE_ANSSI_FIN7.pdf.json,199982,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/processed/pdf/CERTFR-2019-CTI-006.pdf.json,50134,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/processed/pdf/CERTFR-2019-CTI-009.pdf.json,46463,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/processed/pdf/CERTFR-2020-CTI-001.pdf.json,418530,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/processed/pdf/CERTFR-2020-CTI-002.pdf.json,88618,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/processed/pdf/CERTFR-2020-CTI-011.pdf.json,200336,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/processed/pdf/CERTFR-2020-CTI-012.pdf.json,91136,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/processed/pdf/CERTFR-2021-CTI-001.pdf.json,400116,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/processed/pdf/CERTFR-2023-CTI-001.pdf.json,256638,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/processed/pdf/CERTFR-2023-CTI-007.pdf.json,151944,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/processed/pdf/CERTFR-2025-CTI-003.pdf.json,565392,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/processed/pdf/cnil_guide_securite_personnelle_2024.pdf.json,583935,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/processed/txt/01_ANSSI_CyberDico.txt.json,154608,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/processed/txt/02_ANSSI_Rancongiciel_Payer_Rancon.txt.json,8634,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/processed/txt/03_ANSSI_Bonnes_Pratiques_Rancongiciels.txt.json,17503,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/raw/docx/01_ANSSI_REMPAR22_Mise_en_situation_Animation.docx,378742,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/raw/docx/02_ANSSI_REMPAR22_Mise_en_situation_Joueurs.docx,389101,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/raw/docx/03_ANSSI_Simulation_Stimuli_Mails.docx,18905,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/raw/docx/04_ANSSI_Simulation_Cahier_des_charges.docx,225792,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/raw/html/01_cybermalveillance_ransomware_organisations.html,176147,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/raw/html/02_cybermalveillance_definition_ransomware.html,143842,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/raw/html/03_cybermalveillance_sauvegardes.html,146026,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/raw/html/04_cybermalveillance_phishing.html,150977,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/raw/html/05_cybermalveillance_10_mesures.html,145347,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/raw/html/12_certfr_menace_ransomware.html,16661,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/raw/html/13_certfr_lockbit.html,16268,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/raw/html/14_certfr_fin12.html,16125,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/raw/html/15_anssi_10_regles_securite.html,31533,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/raw/html/16_certfr_wannacry.html,23345,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/raw/html/17_anssi_anticiper_gerer_crise_cyber.html,34171,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/raw/html/SteamSetup.exe,2380800,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/raw/pdf/20220427_NP_TLPWHITE_ANSSI_FIN7.pdf,1421860,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/raw/pdf/CERTFR-2019-CTI-006.pdf,896430,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/raw/pdf/CERTFR-2019-CTI-009.pdf,892333,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/raw/pdf/CERTFR-2020-CTI-001.pdf,2008779,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/raw/pdf/CERTFR-2020-CTI-002.pdf,845433,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/raw/pdf/CERTFR-2020-CTI-011.pdf,1191945,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/raw/pdf/CERTFR-2020-CTI-012.pdf,1035897,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/raw/pdf/CERTFR-2021-CTI-001.pdf,1460079,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/raw/pdf/CERTFR-2023-CTI-001.pdf,12215816,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/raw/pdf/CERTFR-2023-CTI-007.pdf,2457887,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/raw/pdf/CERTFR-2025-CTI-003.pdf,9911220,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/raw/pdf/cnil_guide_securite_personnelle_2024.pdf,1744610,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/raw/txt/01_ANSSI_CyberDico.txt,75752,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/raw/txt/02_ANSSI_Rancongiciel_Payer_Rancon.txt,4008,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/raw/txt/03_ANSSI_Bonnes_Pratiques_Rancongiciels.txt,8389,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/vectorized/size_300_overlap_60/chunks.jsonl,4095500,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/vectorized/size_300_overlap_60/manifest.json,334612,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/vectorized/size_500_overlap_100/chunks.jsonl,2995492,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/vectorized/size_500_overlap_100/embeddings.npy,4251776,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/vectorized/size_500_overlap_100/manifest.json,206656,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/vectorized/size_800_overlap_160/chunks.jsonl,2294447,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,data/vectorized/size_800_overlap_160/manifest.json,126271,"Données tierces, dérivées ou base locale : exclues de l'envoi"
+C,docs/CAHIER_DES_CHARGES_WEBCOGNITIVE.md,65063,Original local conservé ; seule la copie préparée sous docs/publication est proposée
+C,docs/CAHIER_DES_CHARGES_WEBCOGNITIVE.pdf,547573,Original local conservé ; seule la copie préparée sous docs/publication est proposée
+C,docs/EXPLICATION_PROJET_WEBCOGNITIVE.md,54639,Original local conservé ; seule la copie préparée sous docs/publication est proposée
+C,docs/FICHIER_EXPLICATIF_WEBCOGNITIVE.pdf,918987,Original local conservé ; seule la copie préparée sous docs/publication est proposée
+A,docs/INSTALLATION_DONNEES.md,3718,"Code, test, configuration ou documentation sélectionnée"
+C,docs/presentation-WebCognitive.pdf,646863,Original local conservé ; seule la copie préparée sous docs/publication est proposée
+A,docs/publication/CAHIER_DES_CHARGES_WEBCOGNITIVE.md,66014,"Code, test, configuration ou documentation sélectionnée"
+A,docs/publication/CAHIER_DES_CHARGES_WEBCOGNITIVE.pdf,744400,"Code, test, configuration ou documentation sélectionnée"
+A,docs/publication/EXPLICATION_PROJET_WEBCOGNITIVE.md,55420,"Code, test, configuration ou documentation sélectionnée"
+A,docs/publication/FICHIER_EXPLICATIF_WEBCOGNITIVE.pdf,957442,"Code, test, configuration ou documentation sélectionnée"
+A,docs/publication/presentation-WebCognitive.pdf,709906,"Code, test, configuration ou documentation sélectionnée"
+A,docs/publication/rapport-WebCognitive.pdf,2391525,"Code, test, configuration ou documentation sélectionnée"
+A,docs/publication/README.md,1667,"Code, test, configuration ou documentation sélectionnée"
+A,docs/publication_assets/accueil.png,399726,"Code, test, configuration ou documentation sélectionnée"
+A,docs/publication_assets/architecture.png,100889,"Code, test, configuration ou documentation sélectionnée"
+A,docs/publication_assets/audit_resume.json,615,"Code, test, configuration ou documentation sélectionnée"
+A,docs/publication_assets/captures_provenance.json,640,"Code, test, configuration ou documentation sélectionnée"
+A,docs/publication_assets/chat_citations.png,276285,"Code, test, configuration ou documentation sélectionnée"
+A,docs/publication_assets/dashboard.png,351283,"Code, test, configuration ou documentation sélectionnée"
+A,docs/publication_assets/documents_preparation.json,701,"Code, test, configuration ou documentation sélectionnée"
+A,docs/publication_assets/fichiers_a_publier.txt,5112,"Code, test, configuration ou documentation sélectionnée"
+A,docs/publication_assets/inventaire_sources.csv,6075,"Code, test, configuration ou documentation sélectionnée"
+A,docs/publication_assets/mots_cles.png,83324,"Code, test, configuration ou documentation sélectionnée"
+A,docs/publication_assets/pytest_publication.xml,15529,"Code, test, configuration ou documentation sélectionnée"
+A,docs/publication_assets/selection_fichiers.csv,36000,"Code, test, configuration ou documentation sélectionnée"
+A,docs/publication_assets/source_pdf.png,380942,"Code, test, configuration ou documentation sélectionnée"
+A,docs/PUBLICATION_GITHUB.md,3601,"Code, test, configuration ou documentation sélectionnée"
+C,docs/rapport-WebCognitive.pdf,2227128,Original local conservé ; seule la copie préparée sous docs/publication est proposée
+A,docs/VALIDATION_PUBLICATION.md,5166,"Code, test, configuration ou documentation sélectionnée"
+A,frontend/__init__.py,83,"Code, test, configuration ou documentation sélectionnée"
+B,frontend/__pycache__/__init__.cpython-310.pyc,238,Cache ou fichier temporaire
+B,frontend/__pycache__/analytics_client.cpython-310.pyc,3140,Cache ou fichier temporaire
+B,frontend/__pycache__/api_client.cpython-310.pyc,8186,Cache ou fichier temporaire
+B,frontend/__pycache__/chart_components.cpython-310.pyc,4676,Cache ou fichier temporaire
+B,frontend/__pycache__/chat_controller.cpython-310.pyc,2692,Cache ou fichier temporaire
+B,frontend/__pycache__/dashboard.cpython-310.pyc,15666,Cache ou fichier temporaire
+B,frontend/__pycache__/session_cache.cpython-310.pyc,1657,Cache ou fichier temporaire
+B,frontend/__pycache__/source_renderer.cpython-310.pyc,2078,Cache ou fichier temporaire
+B,frontend/__pycache__/ui_components.cpython-310.pyc,6361,Cache ou fichier temporaire
+A,frontend/analytics_client.py,2829,"Code, test, configuration ou documentation sélectionnée"
+A,frontend/api_client.py,7729,"Code, test, configuration ou documentation sélectionnée"
+A,frontend/app.py,3329,"Code, test, configuration ou documentation sélectionnée"
+A,frontend/chart_components.py,4495,"Code, test, configuration ou documentation sélectionnée"
+A,frontend/chat_controller.py,2645,"Code, test, configuration ou documentation sélectionnée"
+A,frontend/dashboard.py,17345,"Code, test, configuration ou documentation sélectionnée"
+A,frontend/session_cache.py,1367,"Code, test, configuration ou documentation sélectionnée"
+A,frontend/source_renderer.py,1940,"Code, test, configuration ou documentation sélectionnée"
+A,frontend/style.css,2593,"Code, test, configuration ou documentation sélectionnée"
+A,frontend/ui_components.py,6178,"Code, test, configuration ou documentation sélectionnée"
+A,pytest.ini,514,"Code, test, configuration ou documentation sélectionnée"
+A,README.md,12522,"Code, test, configuration ou documentation sélectionnée"
+A,requirements.txt,261,"Code, test, configuration ou documentation sélectionnée"
+B,scripts/__pycache__/audit_publication.cpython-310.pyc,10363,Cache ou fichier temporaire
+B,scripts/__pycache__/build_rag_quality_documentation.cpython-310.pyc,9104,Cache ou fichier temporaire
+B,scripts/__pycache__/capture_report_screenshots.cpython-310.pyc,8420,Cache ou fichier temporaire
+B,scripts/__pycache__/compare_rag_quality.cpython-310.pyc,5052,Cache ou fichier temporaire
+B,scripts/__pycache__/diagnose_step7_access.cpython-310.pyc,3384,Cache ou fichier temporaire
+B,scripts/__pycache__/generate_final_report.cpython-310.pyc,10953,Cache ou fichier temporaire
+B,scripts/__pycache__/generate_rag_quality_report.cpython-310.pyc,707,Cache ou fichier temporaire
+B,scripts/__pycache__/generate_university_report.cpython-310.pyc,28720,Cache ou fichier temporaire
+B,scripts/__pycache__/report_final_assets.cpython-310.pyc,11651,Cache ou fichier temporaire
+B,scripts/__pycache__/report_final_content.cpython-310.pyc,69699,Cache ou fichier temporaire
+B,scripts/__pycache__/start_local.cpython-310.pyc,4491,Cache ou fichier temporaire
+B,scripts/__pycache__/validate_index_endpoint.cpython-310.pyc,9250,Cache ou fichier temporaire
+B,scripts/__pycache__/validate_step5_answers.cpython-310.pyc,4930,Cache ou fichier temporaire
+B,scripts/__pycache__/validate_step6.cpython-310.pyc,6089,Cache ou fichier temporaire
+C,scripts/audit_publication.py,10560,Outil auxiliaire avec chemins personnels ; examen individuel avant envoi
+A,scripts/audit_step8.py,5180,"Code, test, configuration ou documentation sélectionnée"
+A,scripts/build_rag_quality_documentation.py,9209,"Code, test, configuration ou documentation sélectionnée"
+A,scripts/build_synthetic_report.py,24932,"Code, test, configuration ou documentation sélectionnée"
+C,scripts/build_university_final_report.py,21175,Exclu : dépend du module documentaire non publié et de preuves historiques absentes
+A,scripts/capture_report_screenshots.py,8446,"Code, test, configuration ou documentation sélectionnée"
+A,scripts/capture_step7.py,6181,"Code, test, configuration ou documentation sélectionnée"
+A,scripts/capture_step7_correction.py,7323,"Code, test, configuration ou documentation sélectionnée"
+A,scripts/capture_step8.py,4878,"Code, test, configuration ou documentation sélectionnée"
+A,scripts/check_dashboard_connection.py,2999,"Code, test, configuration ou documentation sélectionnée"
+A,scripts/check_step7_user.ps1,2389,"Code, test, configuration ou documentation sélectionnée"
+A,scripts/check_step8_downloads.py,4199,"Code, test, configuration ou documentation sélectionnée"
+A,scripts/check_university_final_report.py,4730,"Code, test, configuration ou documentation sélectionnée"
+A,scripts/compare_rag_quality.py,5165,"Code, test, configuration ou documentation sélectionnée"
+A,scripts/diagnose_search503.py,5209,"Code, test, configuration ou documentation sélectionnée"
+A,scripts/diagnose_step7_access.py,3582,"Code, test, configuration ou documentation sélectionnée"
+A,scripts/export_university_final_report.ps1,2475,"Code, test, configuration ou documentation sélectionnée"
+A,scripts/generate_final_report.py,9535,"Code, test, configuration ou documentation sélectionnée"
+A,scripts/generate_rag_quality_report.py,1037,"Code, test, configuration ou documentation sélectionnée"
+A,scripts/generate_university_report.py,29850,"Code, test, configuration ou documentation sélectionnée"
+A,scripts/inspect_ui_ux_layout.py,6141,"Code, test, configuration ou documentation sélectionnée"
+A,scripts/report_final_assets.py,9909,"Code, test, configuration ou documentation sélectionnée"
+C,scripts/report_final_content.py,68718,Outil auxiliaire avec chemins personnels ; examen individuel avant envoi
+A,scripts/review_step8_rag.py,6240,"Code, test, configuration ou documentation sélectionnée"
+A,scripts/run_step2.py,1250,"Code, test, configuration ou documentation sélectionnée"
+A,scripts/run_step3.py,2462,"Code, test, configuration ou documentation sélectionnée"
+A,scripts/run_step4.py,2734,"Code, test, configuration ou documentation sélectionnée"
+A,scripts/run_step5.py,6661,"Code, test, configuration ou documentation sélectionnée"
+A,scripts/run_step7.py,959,"Code, test, configuration ou documentation sélectionnée"
+A,scripts/start_local.py,4897,"Code, test, configuration ou documentation sélectionnée"
+A,scripts/validate_index_endpoint.py,10796,"Code, test, configuration ou documentation sélectionnée"
+A,scripts/validate_step4_api.py,3723,"Code, test, configuration ou documentation sélectionnée"
+A,scripts/validate_step5_answers.py,5591,"Code, test, configuration ou documentation sélectionnée"
+A,scripts/validate_step6.py,6108,"Code, test, configuration ou documentation sélectionnée"
+A,scripts/validate_step7_http.py,2891,"Code, test, configuration ou documentation sélectionnée"
+A,scripts/validate_step7_integrity.py,1438,"Code, test, configuration ou documentation sélectionnée"
+A,scripts/validate_step8_rag.py,4311,"Code, test, configuration ou documentation sélectionnée"
+A,scripts/validate_ui_ux_browser.py,10960,"Code, test, configuration ou documentation sélectionnée"
+A,src/__init__.py,49,"Code, test, configuration ou documentation sélectionnée"
+B,src/__pycache__/__init__.cpython-310.pyc,199,Cache ou fichier temporaire
+B,src/__pycache__/__init__.cpython-312.pyc,206,Cache ou fichier temporaire
+A,src/analytics/__init__.py,388,"Code, test, configuration ou documentation sélectionnée"
+B,src/analytics/__pycache__/__init__.cpython-310.pyc,544,Cache ou fichier temporaire
+B,src/analytics/__pycache__/analytics_service.cpython-310.pyc,8809,Cache ou fichier temporaire
+B,src/analytics/__pycache__/chunk_analyzer.cpython-310.pyc,4134,Cache ou fichier temporaire
+B,src/analytics/__pycache__/corpus_analyzer.cpython-310.pyc,4694,Cache ou fichier temporaire
+B,src/analytics/__pycache__/keyword_analyzer.cpython-310.pyc,3695,Cache ou fichier temporaire
+B,src/analytics/__pycache__/routes.cpython-310.pyc,1614,Cache ou fichier temporaire
+A,src/analytics/analytics_service.py,11273,"Code, test, configuration ou documentation sélectionnée"
+A,src/analytics/chunk_analyzer.py,4225,"Code, test, configuration ou documentation sélectionnée"
+A,src/analytics/corpus_analyzer.py,4414,"Code, test, configuration ou documentation sélectionnée"
+A,src/analytics/keyword_analyzer.py,2586,"Code, test, configuration ou documentation sélectionnée"
+A,src/analytics/routes.py,1484,"Code, test, configuration ou documentation sélectionnée"
+A,src/api/__init__.py,45,"Code, test, configuration ou documentation sélectionnée"
+B,src/api/__pycache__/__init__.cpython-310.pyc,196,Cache ou fichier temporaire
+B,src/api/__pycache__/__init__.cpython-312.pyc,203,Cache ou fichier temporaire
+B,src/api/__pycache__/dependencies.cpython-310.pyc,6708,Cache ou fichier temporaire
+B,src/api/__pycache__/main.cpython-310.pyc,4857,Cache ou fichier temporaire
+B,src/api/__pycache__/main.cpython-312.pyc,7553,Cache ou fichier temporaire
+B,src/api/__pycache__/routes.cpython-310.pyc,2462,Cache ou fichier temporaire
+B,src/api/__pycache__/schemas.cpython-310.pyc,4453,Cache ou fichier temporaire
+A,src/api/dependencies.py,6455,"Code, test, configuration ou documentation sélectionnée"
+A,src/api/main.py,5035,"Code, test, configuration ou documentation sélectionnée"
+A,src/api/routes.py,2199,"Code, test, configuration ou documentation sélectionnée"
+A,src/api/schemas.py,3109,"Code, test, configuration ou documentation sélectionnée"
+A,src/database/__init__.py,44,"Code, test, configuration ou documentation sélectionnée"
+B,src/database/__pycache__/__init__.cpython-310.pyc,203,Cache ou fichier temporaire
+B,src/database/__pycache__/chroma_store.cpython-310.pyc,8639,Cache ou fichier temporaire
+A,src/database/chroma_store.py,8531,"Code, test, configuration ou documentation sélectionnée"
+A,src/ingestion/__init__.py,204,"Code, test, configuration ou documentation sélectionnée"
+B,src/ingestion/__pycache__/__init__.cpython-310.pyc,363,Cache ou fichier temporaire
+B,src/ingestion/__pycache__/base_extractor.cpython-310.pyc,2625,Cache ou fichier temporaire
+B,src/ingestion/__pycache__/document_processor.cpython-310.pyc,3980,Cache ou fichier temporaire
+B,src/ingestion/__pycache__/docx_extractor.cpython-310.pyc,2923,Cache ou fichier temporaire
+B,src/ingestion/__pycache__/html_extractor.cpython-310.pyc,2135,Cache ou fichier temporaire
+B,src/ingestion/__pycache__/ingestion_pipeline.cpython-310.pyc,5034,Cache ou fichier temporaire
+B,src/ingestion/__pycache__/pdf_extractor.cpython-310.pyc,2683,Cache ou fichier temporaire
+B,src/ingestion/__pycache__/text_cleaner.cpython-310.pyc,2881,Cache ou fichier temporaire
+B,src/ingestion/__pycache__/txt_extractor.cpython-310.pyc,1456,Cache ou fichier temporaire
+A,src/ingestion/base_extractor.py,2039,"Code, test, configuration ou documentation sélectionnée"
+A,src/ingestion/document_processor.py,4111,"Code, test, configuration ou documentation sélectionnée"
+A,src/ingestion/docx_extractor.py,2117,"Code, test, configuration ou documentation sélectionnée"
+A,src/ingestion/html_extractor.py,1813,"Code, test, configuration ou documentation sélectionnée"
+A,src/ingestion/ingestion_pipeline.py,5554,"Code, test, configuration ou documentation sélectionnée"
+A,src/ingestion/pdf_extractor.py,1790,"Code, test, configuration ou documentation sélectionnée"
+A,src/ingestion/text_cleaner.py,2256,"Code, test, configuration ou documentation sélectionnée"
+A,src/ingestion/txt_extractor.py,1112,"Code, test, configuration ou documentation sélectionnée"
+A,src/llm/__init__.py,41,"Code, test, configuration ou documentation sélectionnée"
+B,src/llm/__pycache__/__init__.cpython-310.pyc,195,Cache ou fichier temporaire
+B,src/llm/__pycache__/ollama_client.cpython-310.pyc,5331,Cache ou fichier temporaire
+A,src/llm/ollama_client.py,4921,"Code, test, configuration ou documentation sélectionnée"
+A,src/services/__init__.py,57,"Code, test, configuration ou documentation sélectionnée"
+B,src/services/__pycache__/__init__.cpython-310.pyc,216,Cache ou fichier temporaire
+B,src/services/__pycache__/context_builder.cpython-310.pyc,3433,Cache ou fichier temporaire
+B,src/services/__pycache__/indexing_service.cpython-310.pyc,12889,Cache ou fichier temporaire
+B,src/services/__pycache__/passage_selector.cpython-310.pyc,6912,Cache ou fichier temporaire
+B,src/services/__pycache__/rag_service.cpython-310.pyc,15161,Cache ou fichier temporaire
+B,src/services/__pycache__/retrieval_evaluator.cpython-310.pyc,4146,Cache ou fichier temporaire
+B,src/services/__pycache__/search_service.cpython-310.pyc,8203,Cache ou fichier temporaire
+A,src/services/context_builder.py,3073,"Code, test, configuration ou documentation sélectionnée"
+A,src/services/indexing_service.py,13925,"Code, test, configuration ou documentation sélectionnée"
+A,src/services/passage_selector.py,5914,"Code, test, configuration ou documentation sélectionnée"
+A,src/services/rag_service.py,17327,"Code, test, configuration ou documentation sélectionnée"
+A,src/services/retrieval_evaluator.py,3072,"Code, test, configuration ou documentation sélectionnée"
+A,src/services/search_service.py,7936,"Code, test, configuration ou documentation sélectionnée"
+A,src/vectorization/__init__.py,268,"Code, test, configuration ou documentation sélectionnée"
+B,src/vectorization/__pycache__/__init__.cpython-310.pyc,430,Cache ou fichier temporaire
+B,src/vectorization/__pycache__/local_embedder.cpython-310.pyc,6707,Cache ou fichier temporaire
+B,src/vectorization/__pycache__/text_chunker.cpython-310.pyc,5158,Cache ou fichier temporaire
+B,src/vectorization/__pycache__/vectorization_pipeline.cpython-310.pyc,15138,Cache ou fichier temporaire
+A,src/vectorization/local_embedder.py,8092,"Code, test, configuration ou documentation sélectionnée"
+A,src/vectorization/text_chunker.py,6012,"Code, test, configuration ou documentation sélectionnée"
+A,src/vectorization/vectorization_pipeline.py,17381,"Code, test, configuration ou documentation sélectionnée"
+B,tests/test_step2/__pycache__/conftest.cpython-310-pytest-9.1.1.pyc,2739,Cache ou fichier temporaire
+B,tests/test_step2/__pycache__/test_document_processor.cpython-310-pytest-9.1.1.pyc,2510,Cache ou fichier temporaire
+B,tests/test_step2/__pycache__/test_docx_extractor.cpython-310-pytest-9.1.1.pyc,3092,Cache ou fichier temporaire
+B,tests/test_step2/__pycache__/test_empty_document.cpython-310-pytest-9.1.1.pyc,1776,Cache ou fichier temporaire
+B,tests/test_step2/__pycache__/test_html_extractor.cpython-310-pytest-9.1.1.pyc,2478,Cache ou fichier temporaire
+B,tests/test_step2/__pycache__/test_ingestion_pipeline.cpython-310-pytest-9.1.1.pyc,9897,Cache ou fichier temporaire
+B,tests/test_step2/__pycache__/test_pdf_extractor.cpython-310-pytest-9.1.1.pyc,2755,Cache ou fichier temporaire
+B,tests/test_step2/__pycache__/test_text_cleaner.cpython-310-pytest-9.1.1.pyc,2942,Cache ou fichier temporaire
+B,tests/test_step2/__pycache__/test_txt_extractor.cpython-310-pytest-9.1.1.pyc,1910,Cache ou fichier temporaire
+A,tests/test_step2/conftest.py,2254,"Code, test, configuration ou documentation sélectionnée"
+A,tests/test_step2/test_document_processor.py,1164,"Code, test, configuration ou documentation sélectionnée"
+A,tests/test_step2/test_docx_extractor.py,978,"Code, test, configuration ou documentation sélectionnée"
+A,tests/test_step2/test_empty_document.py,539,"Code, test, configuration ou documentation sélectionnée"
+A,tests/test_step2/test_html_extractor.py,756,"Code, test, configuration ou documentation sélectionnée"
+A,tests/test_step2/test_ingestion_pipeline.py,3401,"Code, test, configuration ou documentation sélectionnée"
+A,tests/test_step2/test_pdf_extractor.py,943,"Code, test, configuration ou documentation sélectionnée"
+A,tests/test_step2/test_text_cleaner.py,799,"Code, test, configuration ou documentation sélectionnée"
+A,tests/test_step2/test_txt_extractor.py,770,"Code, test, configuration ou documentation sélectionnée"
+B,tests/test_step3/__pycache__/conftest.cpython-310-pytest-9.1.1.pyc,3328,Cache ou fichier temporaire
+B,tests/test_step3/__pycache__/test_local_embedder.cpython-310-pytest-9.1.1.pyc,8787,Cache ou fichier temporaire
+B,tests/test_step3/__pycache__/test_text_chunker.cpython-310-pytest-9.1.1.pyc,15042,Cache ou fichier temporaire
+B,tests/test_step3/__pycache__/test_vectorization_pipeline.cpython-310-pytest-9.1.1.pyc,11152,Cache ou fichier temporaire
+A,tests/test_step3/conftest.py,1385,"Code, test, configuration ou documentation sélectionnée"
+A,tests/test_step3/test_local_embedder.py,2908,"Code, test, configuration ou documentation sélectionnée"
+A,tests/test_step3/test_text_chunker.py,2524,"Code, test, configuration ou documentation sélectionnée"
+A,tests/test_step3/test_vectorization_pipeline.py,4748,"Code, test, configuration ou documentation sélectionnée"
+B,tests/test_step4/__pycache__/conftest.cpython-310-pytest-9.1.1.pyc,3616,Cache ou fichier temporaire
+B,tests/test_step4/__pycache__/test_api.cpython-310-pytest-9.1.1.pyc,20390,Cache ou fichier temporaire
+B,tests/test_step4/__pycache__/test_chroma_store.cpython-310-pytest-9.1.1.pyc,6650,Cache ou fichier temporaire
+B,tests/test_step4/__pycache__/test_index_endpoint.cpython-310-pytest-9.1.1.pyc,15135,Cache ou fichier temporaire
+B,tests/test_step4/__pycache__/test_indexing_service.cpython-310-pytest-9.1.1.pyc,8647,Cache ou fichier temporaire
+B,tests/test_step4/__pycache__/test_search_service.cpython-310-pytest-9.1.1.pyc,6246,Cache ou fichier temporaire
+A,tests/test_step4/conftest.py,2556,"Code, test, configuration ou documentation sélectionnée"
+A,tests/test_step4/test_api.py,7982,"Code, test, configuration ou documentation sélectionnée"
+A,tests/test_step4/test_chroma_store.py,2715,"Code, test, configuration ou documentation sélectionnée"
+A,tests/test_step4/test_index_endpoint.py,8117,"Code, test, configuration ou documentation sélectionnée"
+A,tests/test_step4/test_indexing_service.py,4269,"Code, test, configuration ou documentation sélectionnée"
+A,tests/test_step4/test_search_service.py,2748,"Code, test, configuration ou documentation sélectionnée"
+B,tests/test_step5/__pycache__/conftest.cpython-310-pytest-9.1.1.pyc,1518,Cache ou fichier temporaire
+B,tests/test_step5/__pycache__/test_grounded_excerpts.cpython-310-pytest-9.1.1.pyc,12537,Cache ou fichier temporaire
+B,tests/test_step5/__pycache__/test_ollama_client.cpython-310-pytest-9.1.1.pyc,3144,Cache ou fichier temporaire
+B,tests/test_step5/__pycache__/test_quality_regressions.cpython-310-pytest-9.1.1.pyc,18712,Cache ou fichier temporaire
+B,tests/test_step5/__pycache__/test_rag_service.cpython-310-pytest-9.1.1.pyc,10437,Cache ou fichier temporaire
+B,tests/test_step5/__pycache__/test_retrieval.cpython-310-pytest-9.1.1.pyc,8442,Cache ou fichier temporaire
+A,tests/test_step5/conftest.py,887,"Code, test, configuration ou documentation sélectionnée"
+A,tests/test_step5/test_grounded_excerpts.py,6349,"Code, test, configuration ou documentation sélectionnée"
+A,tests/test_step5/test_ollama_client.py,1710,"Code, test, configuration ou documentation sélectionnée"
+A,tests/test_step5/test_quality_regressions.py,8279,"Code, test, configuration ou documentation sélectionnée"
+A,tests/test_step5/test_rag_service.py,5351,"Code, test, configuration ou documentation sélectionnée"
+A,tests/test_step5/test_retrieval.py,3081,"Code, test, configuration ou documentation sélectionnée"
+B,tests/test_step6/__pycache__/conftest.cpython-310-pytest-9.1.1.pyc,949,Cache ou fichier temporaire
+B,tests/test_step6/__pycache__/test_api_client.cpython-310-pytest-9.1.1.pyc,16402,Cache ou fichier temporaire
+B,tests/test_step6/__pycache__/test_chat_controller.cpython-310-pytest-9.1.1.pyc,7059,Cache ou fichier temporaire
+B,tests/test_step6/__pycache__/test_real_frontend.cpython-310-pytest-9.1.1.pyc,1594,Cache ou fichier temporaire
+B,tests/test_step6/__pycache__/test_sources.cpython-310-pytest-9.1.1.pyc,2727,Cache ou fichier temporaire
+B,tests/test_step6/__pycache__/test_streamlit_app.cpython-310-pytest-9.1.1.pyc,15897,Cache ou fichier temporaire
+A,tests/test_step6/conftest.py,647,"Code, test, configuration ou documentation sélectionnée"
+A,tests/test_step6/test_api_client.py,5904,"Code, test, configuration ou documentation sélectionnée"
+A,tests/test_step6/test_chat_controller.py,2035,"Code, test, configuration ou documentation sélectionnée"
+A,tests/test_step6/test_real_frontend.py,787,"Code, test, configuration ou documentation sélectionnée"
+A,tests/test_step6/test_sources.py,1019,"Code, test, configuration ou documentation sélectionnée"
+A,tests/test_step6/test_streamlit_app.py,6341,"Code, test, configuration ou documentation sélectionnée"
+B,tests/test_step7/__pycache__/conftest.cpython-310-pytest-9.1.1.pyc,2254,Cache ou fichier temporaire
+B,tests/test_step7/__pycache__/test_access_diagnostics.cpython-310-pytest-9.1.1.pyc,8957,Cache ou fichier temporaire
+B,tests/test_step7/__pycache__/test_analysis.cpython-310-pytest-9.1.1.pyc,18587,Cache ou fichier temporaire
+B,tests/test_step7/__pycache__/test_api_charts_ui.cpython-310-pytest-9.1.1.pyc,30044,Cache ou fichier temporaire
+B,tests/test_step7/__pycache__/test_backend_connection.cpython-310-pytest-9.1.1.pyc,4693,Cache ou fichier temporaire
+B,tests/test_step7/__pycache__/test_session_cache.cpython-310-pytest-9.1.1.pyc,4145,Cache ou fichier temporaire
+A,tests/test_step7/conftest.py,2013,"Code, test, configuration ou documentation sélectionnée"
+A,tests/test_step7/test_access_diagnostics.py,3643,"Code, test, configuration ou documentation sélectionnée"
+A,tests/test_step7/test_analysis.py,7613,"Code, test, configuration ou documentation sélectionnée"
+A,tests/test_step7/test_api_charts_ui.py,12569,"Code, test, configuration ou documentation sélectionnée"
+A,tests/test_step7/test_backend_connection.py,2144,"Code, test, configuration ou documentation sélectionnée"
+A,tests/test_step7/test_session_cache.py,1797,"Code, test, configuration ou documentation sélectionnée"
+B,tests/test_step8/__pycache__/test_exports.cpython-310-pytest-9.1.1.pyc,3700,Cache ou fichier temporaire
+B,tests/test_step8/__pycache__/test_recovery.cpython-310-pytest-9.1.1.pyc,7647,Cache ou fichier temporaire
+B,tests/test_step8/__pycache__/test_startup.cpython-310-pytest-9.1.1.pyc,2969,Cache ou fichier temporaire
+A,tests/test_step8/test_exports.py,1149,"Code, test, configuration ou documentation sélectionnée"
+A,tests/test_step8/test_recovery.py,3534,"Code, test, configuration ou documentation sélectionnée"
+A,tests/test_step8/test_startup.py,1450,"Code, test, configuration ou documentation sélectionnée"

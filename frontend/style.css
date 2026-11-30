@@ -1,0 +1,37 @@
+/* Streamlit 1.64 : thème natif et clés publiques ; les data-testid ciblent
+   seulement les primitives dont la typographie ne possède pas de réglage natif. */
+:root { --wce-border: #d9e2ee; --wce-accent: #1762c4; }
+.stMainBlockContainer { max-width: 82rem; padding-top: 4.5rem; padding-bottom: 3rem; }
+hr { margin: .5rem 0; }
+h1, h2, h3, summary, [role="tablist"], .st-key-analytics_kpis { scroll-margin-top: 5rem; }
+h1 { letter-spacing: -.035em; line-height: 1.18; }
+h3 { letter-spacing: -.015em; }
+.st-key-brand { padding: .3rem 0 .7rem; }
+.st-key-brand p { font-size: 1.12rem; }
+.st-key-brand [data-testid="stCaptionContainer"] p { font-size: .85rem; color: #c1d2e8; }
+[data-testid="stCaptionContainer"] { opacity: 1 !important; color: #52647b; }
+[data-testid="stSidebar"] [data-testid="stCaptionContainer"] { color: #c1d2e8; }
+.st-key-wce_navigation label { padding: .65rem .7rem; border-radius: .6rem; min-height: 44px; }
+.st-key-wce_navigation label:has(input:checked) { background: #264568; box-shadow: inset 3px 0 #75b9ff; }
+.st-key-welcome { background: white; border-radius: 1rem; margin: 1.5rem 0; padding: .3rem; }
+.st-key-welcome button { text-align: left; }
+[data-testid="stChatMessage"] { border: 1px solid var(--wce-border); border-radius: .9rem; padding: 1.4rem; margin: 1rem 0; background: white; }
+[data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarUser"]) { background: #edf3fc; }
+[data-testid="stText"] { font-family: inherit; line-height: 1.75; overflow-wrap: anywhere; }
+[data-testid="stChatMessage"] [data-testid="stText"] { max-width: 78ch; }
+[data-testid="stMetric"] { background: white; min-height: 112px; box-shadow: 0 2px 7px #172b4605; }
+[data-testid="stMetricValue"], [data-testid="stMetricValue"] p { font-size: 1.65rem; white-space: normal; overflow: visible; }
+[data-testid="stMetricLabel"] p { white-space: normal; }
+.stButton button, .stDownloadButton button { min-height: 44px; transition: border-color 150ms ease, background-color 150ms ease; }
+button:focus-visible, textarea:focus-visible, input:focus-visible, summary:focus-visible, [role="tab"]:focus-visible {
+    outline: 3px solid #1762c4 !important; outline-offset: 3px;
+}
+[data-testid="stSidebar"] :focus-visible { outline-color: #75b9ff !important; }
+@media (max-width: 640px) {
+    .stMainBlockContainer { padding: 4rem .9rem 2rem; }
+    [data-testid="stChatMessage"] { padding: .9rem; }
+    h1 { font-size: 1.9rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

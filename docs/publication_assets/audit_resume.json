@@ -1,0 +1,38 @@
+{
+  "remotes": [],
+  "candidates": 151,
+  "categories": {
+    "A": 151,
+    "B": 102,
+    "C": 83
+  },
+  "largest_candidate": {
+    "category": "A",
+    "path": "docs/publication/rapport-WebCognitive.pdf",
+    "bytes": 2391525,
+    "reason": "Code, test, configuration ou documentation sélectionnée"
+  },
+  "warnings": [],
+  "historical_secret_patterns": [],
+  "raw_files_already_in_history": 30,
+  "protected_files_unchanged": 161,
+  "commits_created": 0,
+  "push_performed": false,
+  "source_branch": "master",
+  "source_head": "48e2fabc4697015b1e38e46ddf389f2b7e6c932d",
+  "publication_branch": "main",
+  "history_strategy": "New root; no original commits imported",
+  "visibility": "private",
+  "authorization": "User explicitly approved creation and push",
+  "report_generation": {
+    "import": "passed in isolated copy",
+    "generation": "blocked by absent historical verified_facts.json",
+    "generator_published": false
+  },
+  "initial_selection_bytes": 7196784,
+  "copy_validation": {
+    "first_run_passed": 87,
+    "first_run_failed_missing_data": 2,
+    "seconds": 5.07
+  }
+}
